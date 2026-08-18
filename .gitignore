@@ -1,0 +1,12 @@
+# Terraform служебные файлы
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+
+# SSH и приватные ключи
+*.pem
+*.pkcs12
+id_rsa
+id_rsa.pub
